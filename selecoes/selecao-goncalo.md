@@ -4,8 +4,8 @@ Aluno: Gonçalo Gonçalves
 Treinador: Gajo Pensa Muito
 Capitão: Neumann
 
-1 
-2 DF Rothe
+1 GR Neumann
+2 
 3 DF Querfeld
 4 DF Renato
 5 DF Parra
